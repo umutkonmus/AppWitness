@@ -1,0 +1,41 @@
+name: AppWitness
+options:
+  bundleIdPrefix: com.appwitness
+  deploymentTarget:
+    macOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "15.0"
+    DEVELOPMENT_TEAM: 6YANNN5W87
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  AppWitness:
+    type: application
+    platform: macOS
+    sources: [AppWitness]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.appwitness.mac
+        PRODUCT_NAME: App Witness
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        CODE_SIGN_ENTITLEMENTS: AppWitness/AppWitness.entitlements
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_STYLE: Automatic
+    scheme:
+      testTargets: [AppWitnessTests]
+  AppWitnessTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [AppWitnessTests]
+    dependencies:
+      - target: AppWitness
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.appwitness.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/App Witness.app/Contents/MacOS/App Witness"
+        BUNDLE_LOADER: "$(TEST_HOST)"

@@ -1,0 +1,447 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		065CAB0ED4B07ED4C069C272 /* SearchSettingsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B80AC327526655D5C35C9CF /* SearchSettingsViews.swift */; };
+		1AEE1650CE2E317CE71D0746 /* AppWitnessTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A4CD655D1F1F0242DD1E279 /* AppWitnessTests.swift */; };
+		2F169DC0C6B715E69604FAE5 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCBFC7156ABFE9E8C2104715 /* AppViewModel.swift */; };
+		470558B2D157796CA89BCC2F /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E046DF784A38FD14F4628FE /* Services.swift */; };
+		90A111DCD82560AF2F73B6F2 /* ReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AEC989945BEAC5A69152535 /* ReportView.swift */; };
+		91418943F0C95B15409C8B61 /* AppWitnessApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DB5C755B4515AD61BF34D92 /* AppWitnessApp.swift */; };
+		AE669603DE5DF7025A4F0E71 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67F6F931581B66D3878AA859 /* ContentView.swift */; };
+		C60BE8F3C1C715B97020DB56 /* StatusMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC4E83759CE6E9BBE178289E /* StatusMenuView.swift */; };
+		C746CA5F4A6CF3D32F105664 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2CCC791C481DCD35A92BB618 /* Assets.xcassets */; };
+		FA98833A012800AF420F3CF0 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02AE33A06CD3EC5749B88DB1 /* Models.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D51BE12A0F83E3FC05870A87 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5ECDD4BE5DEC30EB41BD8B11 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3D7F61382B842375966CF358;
+			remoteInfo = AppWitness;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		02AE33A06CD3EC5749B88DB1 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		0A4CD655D1F1F0242DD1E279 /* AppWitnessTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppWitnessTests.swift; sourceTree = "<group>"; };
+		1E046DF784A38FD14F4628FE /* Services.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		2CCC791C481DCD35A92BB618 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4DB5C755B4515AD61BF34D92 /* AppWitnessApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppWitnessApp.swift; sourceTree = "<group>"; };
+		67F6F931581B66D3878AA859 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		6B80AC327526655D5C35C9CF /* SearchSettingsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchSettingsViews.swift; sourceTree = "<group>"; };
+		7AEC989945BEAC5A69152535 /* ReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportView.swift; sourceTree = "<group>"; };
+		7E947D5FF409E3AF2C715278 /* AppWitness.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AppWitness.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		82B0A9AECE72840AEC423A2F /* AppWitness.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AppWitness.entitlements; sourceTree = "<group>"; };
+		B75E71CC73007ECACFF0BD90 /* AppWitnessTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AppWitnessTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CCBFC7156ABFE9E8C2104715 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		DC4E83759CE6E9BBE178289E /* StatusMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusMenuView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		216D59423BB8CFDBA4AA0D52 = {
+			isa = PBXGroup;
+			children = (
+				651C57AAD20800B018A08F37 /* AppWitness */,
+				7A2A5CBD1915C9B6A83A6FA1 /* AppWitnessTests */,
+				7446F7A82437B8C60EB17171 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		651C57AAD20800B018A08F37 /* AppWitness */ = {
+			isa = PBXGroup;
+			children = (
+				CCBFC7156ABFE9E8C2104715 /* AppViewModel.swift */,
+				82B0A9AECE72840AEC423A2F /* AppWitness.entitlements */,
+				4DB5C755B4515AD61BF34D92 /* AppWitnessApp.swift */,
+				2CCC791C481DCD35A92BB618 /* Assets.xcassets */,
+				67F6F931581B66D3878AA859 /* ContentView.swift */,
+				02AE33A06CD3EC5749B88DB1 /* Models.swift */,
+				7AEC989945BEAC5A69152535 /* ReportView.swift */,
+				6B80AC327526655D5C35C9CF /* SearchSettingsViews.swift */,
+				1E046DF784A38FD14F4628FE /* Services.swift */,
+				DC4E83759CE6E9BBE178289E /* StatusMenuView.swift */,
+			);
+			path = AppWitness;
+			sourceTree = "<group>";
+		};
+		7446F7A82437B8C60EB17171 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7E947D5FF409E3AF2C715278 /* AppWitness.app */,
+				B75E71CC73007ECACFF0BD90 /* AppWitnessTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7A2A5CBD1915C9B6A83A6FA1 /* AppWitnessTests */ = {
+			isa = PBXGroup;
+			children = (
+				0A4CD655D1F1F0242DD1E279 /* AppWitnessTests.swift */,
+			);
+			path = AppWitnessTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1369CE3C853E8644CB180C09 /* AppWitnessTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 669FDA688DAFE75ADDA4CA91 /* Build configuration list for PBXNativeTarget "AppWitnessTests" */;
+			buildPhases = (
+				87671BED0E544095A6DA92E0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8D8271D891D71D646191F057 /* PBXTargetDependency */,
+			);
+			name = AppWitnessTests;
+			packageProductDependencies = (
+			);
+			productName = AppWitnessTests;
+			productReference = B75E71CC73007ECACFF0BD90 /* AppWitnessTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3D7F61382B842375966CF358 /* AppWitness */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C8F51BFDC7BD0A70D8887AE6 /* Build configuration list for PBXNativeTarget "AppWitness" */;
+			buildPhases = (
+				BCAE7FE846816D24FEC6BC41 /* Sources */,
+				2BF1D364CE18E923A58BDBC4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AppWitness;
+			packageProductDependencies = (
+			);
+			productName = AppWitness;
+			productReference = 7E947D5FF409E3AF2C715278 /* AppWitness.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5ECDD4BE5DEC30EB41BD8B11 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1369CE3C853E8644CB180C09 = {
+						DevelopmentTeam = 6YANNN5W87;
+					};
+					3D7F61382B842375966CF358 = {
+						DevelopmentTeam = 6YANNN5W87;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 536CCDCE84FB4E814E0AA2C9 /* Build configuration list for PBXProject "AppWitness" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 216D59423BB8CFDBA4AA0D52;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3D7F61382B842375966CF358 /* AppWitness */,
+				1369CE3C853E8644CB180C09 /* AppWitnessTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2BF1D364CE18E923A58BDBC4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C746CA5F4A6CF3D32F105664 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		87671BED0E544095A6DA92E0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1AEE1650CE2E317CE71D0746 /* AppWitnessTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCAE7FE846816D24FEC6BC41 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2F169DC0C6B715E69604FAE5 /* AppViewModel.swift in Sources */,
+				91418943F0C95B15409C8B61 /* AppWitnessApp.swift in Sources */,
+				AE669603DE5DF7025A4F0E71 /* ContentView.swift in Sources */,
+				FA98833A012800AF420F3CF0 /* Models.swift in Sources */,
+				90A111DCD82560AF2F73B6F2 /* ReportView.swift in Sources */,
+				065CAB0ED4B07ED4C069C272 /* SearchSettingsViews.swift in Sources */,
+				470558B2D157796CA89BCC2F /* Services.swift in Sources */,
+				C60BE8F3C1C715B97020DB56 /* StatusMenuView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8D8271D891D71D646191F057 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3D7F61382B842375966CF358 /* AppWitness */;
+			targetProxy = D51BE12A0F83E3FC05870A87 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		10D6C4DB758F90460D7428F8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.appwitness.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/App Witness.app/Contents/MacOS/App Witness";
+			};
+			name = Debug;
+		};
+		4581684BFB2B604F0E16395A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 6YANNN5W87;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		6E9A7B5AB4EA0EE0E7A052CF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 6YANNN5W87;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		7F3EB59522811154F6D89D14 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.appwitness.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/App Witness.app/Contents/MacOS/App Witness";
+			};
+			name = Release;
+		};
+		99F30CA6EC182545C5A7EEBF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = AppWitness/AppWitness.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.appwitness.mac;
+				PRODUCT_NAME = "App Witness";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		CC09EB20D8BF2932EBB1E593 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = AppWitness/AppWitness.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.appwitness.mac;
+				PRODUCT_NAME = "App Witness";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		536CCDCE84FB4E814E0AA2C9 /* Build configuration list for PBXProject "AppWitness" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E9A7B5AB4EA0EE0E7A052CF /* Debug */,
+				4581684BFB2B604F0E16395A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		669FDA688DAFE75ADDA4CA91 /* Build configuration list for PBXNativeTarget "AppWitnessTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10D6C4DB758F90460D7428F8 /* Debug */,
+				7F3EB59522811154F6D89D14 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C8F51BFDC7BD0A70D8887AE6 /* Build configuration list for PBXNativeTarget "AppWitness" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC09EB20D8BF2932EBB1E593 /* Debug */,
+				99F30CA6EC182545C5A7EEBF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5ECDD4BE5DEC30EB41BD8B11 /* Project object */;
+}
