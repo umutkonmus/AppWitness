@@ -1,0 +1,36 @@
+name: Build and test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: macOS tests
+    runs-on: macos-15
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate project
+        run: xcodegen generate
+
+      - name: Build and test
+        run: |
+          xcodebuild \
+            -project AppWitness.xcodeproj \
+            -scheme AppWitness \
+            -destination 'platform=macOS' \
+            -derivedDataPath "$RUNNER_TEMP/AppWitnessDerived" \
+            CODE_SIGNING_ALLOWED=NO \
+            test

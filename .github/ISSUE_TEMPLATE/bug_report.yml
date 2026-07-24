@@ -1,0 +1,51 @@
+name: Bug report
+description: Report reproducible incorrect behavior
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping improve App Witness. Remove personal paths and file contents from logs.
+  - type: input
+    id: version
+    attributes:
+      label: App Witness version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "15.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the actual and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start a session
+        2. Install…
+        3. Finish the session
+    validations:
+      required: true
+  - type: dropdown
+    id: disk_access
+    attributes:
+      label: Full Disk Access
+      options:
+        - Enabled
+        - Disabled
+        - Not sure
+    validations:
+      required: true
+
